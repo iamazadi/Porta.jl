@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"/><meta name="viewport" content="width=device-width, initial-scale=1.0"/><meta name="referrer" content="no-referrer"/><title>Applied Robotics · Porta.jl</title><meta name="title" content="Applied Robotics · Porta.jl"/><meta property="og:title" content="Applied Robotics · Porta.jl"/><meta property="twitter:title" content="Applied Robotics · Porta.jl"/><meta name="description" content="Applied Robotics"/><meta property="og:description" content="Applied Robotics"/><meta property="twitter:description" content="Applied Robotics"/><script data-outdated-warner src="assets/warner.js"></script><link href="https://cdnjs.cloudflare.com/ajax/libs/lato-font/3.0.0/css/lato-font.min.css" rel="stylesheet" type="text/css"/><link href="https://cdnjs.cloudflare.com/ajax/libs/juliamono/0.63.2/juliamono.min.css" rel="stylesheet" type="text/css"/><link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/fontawesome.min.css" rel="stylesheet" type="text/css"/><link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/solid.min.css" rel="stylesheet" type="text/css"/><link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/brands.min.css" rel="stylesheet" type="text/css"/><link href="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.8/katex.min.css" rel="stylesheet" type="text/css"/><script>documenterBaseURL="."</script><script src="https://cdnjs.cloudflare.com/ajax/libs/require.js/2.3.6/require.min.js" data-main="assets/documenter.js"></script><script src="search_index.js"></script><script src="siteinfo.js"></script><script src="../versions.js"></script><link class="docs-theme-link" rel="stylesheet" type="text/css" href="assets/themes/catppuccin-mocha.css" data-theme-name="catppuccin-mocha"/><link class="docs-theme-link" rel="stylesheet" type="text/css" href="assets/themes/catppuccin-macchiato.css" data-theme-name="catppuccin-macchiato"/><link class="docs-theme-link" rel="stylesheet" type="text/css" href="assets/themes/catppuccin-frappe.css" data-theme-name="catppuccin-frappe"/><link class="docs-theme-link" rel="stylesheet" type="text/css" href="assets/themes/catppuccin-latte.css" data-theme-name="catppuccin-latte"/><link class="docs-theme-link" rel="stylesheet" type="text/css" href="assets/themes/documenter-dark.css" data-theme-name="documenter-dark" data-theme-primary-dark/><link class="docs-theme-link" rel="stylesheet" type="text/css" href="assets/themes/documenter-light.css" data-theme-name="documenter-light" data-theme-primary/><script src="assets/themeswap.js"></script></head><body><div id="documenter"><nav class="docs-sidebar"><a class="docs-logo" href="index.html"><img class="docs-light-only" src="assets/logo.gif" alt="Porta.jl logo"/><img class="docs-dark-only" src="assets/logo-dark.png" alt="Porta.jl logo"/></a><div class="docs-package-name"><span class="docs-autofit"><a href="index.html">Porta.jl</a></span></div><button class="docs-search-query input is-rounded is-small is-clickable my-2 mx-auto py-1 px-2" id="documenter-search-query">Search docs (Ctrl + /)</button><ul class="docs-menu"><li><a class="tocitem" href="index.html">Home</a></li><li><a class="tocitem" href="hopffibration.html">Hopf Fibration</a></li><li><a class="tocitem" href="newsreport.html">News Report</a></li><li><a class="tocitem" href="reactionwheelunicycle.html">Reaction Wheel Unicycle</a></li><li><a class="tocitem" href="ordinarydifferentialequations.html">Ordinary Differential Equations</a></li><li><a class="tocitem" href="multivariablecalculus.html">Multivariable Calculus</a></li><li><a class="tocitem" href="maxwellfield_persian.html">The Maxwell Field (Persian)</a></li><li><a class="tocitem" href="shapeoperator.html">The Shape Operator</a></li><li><a class="tocitem" href="reactionwheelunicycle_persian.html">The Unicycle (Persian)</a></li><li><a class="tocitem" href="infraredcommunication.html">Infrared Communication</a></li><li class="is-active"><a class="tocitem" href="robotics.html">Applied Robotics</a></li></ul><div class="docs-version-selector field has-addons"><div class="control"><span class="docs-label button is-static is-size-7">Version</span></div><div class="docs-selector control is-expanded"><div class="select is-fullwidth is-size-7"><select id="documenter-version-selector"></select></div></div></div></nav><div class="docs-main"><header class="docs-navbar"><a class="docs-sidebar-button docs-navbar-link fa-solid fa-bars is-hidden-desktop" id="documenter-sidebar-button" href="#"></a><nav class="breadcrumb"><ul class="is-hidden-mobile"><li class="is-active"><a href="robotics.html">Applied Robotics</a></li></ul><ul class="is-hidden-tablet"><li class="is-active"><a href="robotics.html">Applied Robotics</a></li></ul></nav><div class="docs-right"><a class="docs-navbar-link" href="https://github.com/iamazadi/Porta.jl" title="View the repository on GitHub"><span class="docs-icon fa-brands"></span><span class="docs-label is-hidden-touch">GitHub</span></a><a class="docs-navbar-link" href="https://github.com/iamazadi/Porta.jl/blob/master/docs/src/robotics.md" title="Edit source on GitHub"><span class="docs-icon fa-solid"></span></a><a class="docs-settings-button docs-navbar-link fa-solid fa-gear" id="documenter-settings-button" href="#" title="Settings"></a><a class="docs-article-toggle-button fa-solid fa-chevron-up" id="documenter-article-toggle-button" href="javascript:;" title="Collapse all docstrings"></a></div></header><article class="content" id="documenter-page"><h1 id="Applied-Robotics"><a class="docs-heading-anchor" href="#Applied-Robotics">Applied Robotics</a><a id="Applied-Robotics-1"></a><a class="docs-heading-anchor-permalink" href="#Applied-Robotics" title="Permalink"></a></h1><div dir = "rtl">
+<h1>
+رباتیک کاربردی
+</h1>
+<h2>
+کنترل موتورهای یک ربات
+</h2>
+<h3>
+محاسبه زاویه‌های تتا یک و تتا دو توسط سینماتیک ربات
+</h3>
+<p>
+معادله مستقیم سینماتیک ربات:
+</p>
+</div><p><span>$A = \begin{bmatrix} A_x \\ A_y \end{bmatrix}‍‍‍‍$</span></p><div dir = "rtl">
+<ul>
+<li>
+موتور ۱: M یک
+</li>
+<li>
+موتور ۲: M دو
+</li>
+<li>
+رابط L
+</li>
+</ul>
+</div><p><span>$L^2 = L_1^2 + L_2^2 + 2 L_1 L_2 cos(\theta_2)$</span></p><p><span>$L^2 - L_1^2 - L_2^2 = 2 L_1 L_2 cos(\theta_2)$</span></p><p><span>$cos(\theta_2) = \frac{L^2 - L_1^2 - L_2^2}{2 L_1 L_2}$</span></p><p><span>$A_x = L_1 cos(\theta_1) + L_2 cos(\theta_1 + \theta_2)$</span></p><p><span>$A_y = L_1 sin(\theta_1) + L_2 sin(\theta_1 + \theta_2)$</span></p><p><span>$L^2 = A_x^2 + A_y^2$</span></p><p><span>$cos(\theta_2) = \frac{A_x^2 + A_y^2 - L_1^2 - L_2^2}{2 L_1 L_2} \ \longrightarrow \theta_2$</span></p><p><span>$cos(\alpha) = \frac{L_1 + L_2 cos(\theta_2)}{L} \ \longrightarrow \alpha$</span></p><p><span>$\frac{A_y}{A_x} = tan(\theta_1 + \alpha) \longrightarrow \theta_1 + \alpha \longrightarrow \ \theta_1$</span></p><div dir = "rtl">
+<h2>
+ژاکوبین
+</h2>
+<h3>
+تعریف ریاضی
+</h3>
+<h4>
+تعریف نگاشت
+</h4>
+<p>
+در ریاضی، از نگاشت برای فرق گذاشتن میان تابع‌های ویژه استفاده می‌شود. برای مثال، یک نگاشت خطی ناظر بر تشابه در میان فضاهای برداری است، در حالی که اصطلاح  تابع خطی می‌تواند به این معنی به کار برده شود یا به معنی چند جمله‌ای خطی باشد
+(تابعی که به شکل خط در دستگاه مختصات دکارتی رسم می‌شود). در هر شاخه از ریاضی نگاشت معنی تخصصی پیدا می‌کند. به عنوان نمونه، یک نگاشت در توپولوژی یعنی تبدیل پیوسته، در جبر خطی یعنی تبدیل خطی، و غیره. نگاشت‌هایی از نوع خاص همچنین اصطلاح ویژه خود را دارند: همریختی در جبر، ایزومتری در هندسه، عملگر در آنالیز ریاضی، و نمایش گروه در نظریه‌ی گروه‌ها.
+</p>
+<p>
+فرض کنید یک نگاشت یا تابع برداری داشته باشیم که n متغیر ورودی را به m متغیر خروجی تبدیل می‌کند.
+</p>
+</div><p><span>$f: \mathbb{R}^n \longrightarrow \mathbb{R}^m$</span></p><p><span>$X = \begin{bmatrix} x_1 \\ x_2 \\ x_3 \\ \vdots \\ x_n \end{bmatrix}‍‍‍‍$</span></p><p><span>$f(X) = \begin{bmatrix} f_1(x_1, x_2, \cdots, x_n) \\ f_2(x_1, x_2, \cdots, x_n) \\ \vdots \\ f_m(x_1, x_2, \cdots, x_n) \end{bmatrix}‍‍‍‍$</span></p><p><span>$\dot{A} = \begin{bmatrix} \dot{A_x} \\ \dot{A_y} \end{bmatrix}$</span></p><p><span>$\dot{\theta} = \begin{bmatrix} \dot{\theta_1} \\ \dot{\theta_2} \end{bmatrix}$</span></p><div dir = "rtl">
+<p>
+ماتریس ژاکوبین را که با حرف J نمایش می‌دهند و یک ماتریس با ابعاد m در n می‌باشد، از تمام مشتقات جزيی مرتبه اول است.
+</p>
+</div><p><span>$J = \frac{\partial f}{\partial x} = \begin{bmatrix} \frac{\partial f_1}{\partial x_1} &amp; \frac{\partial f_1}{\partial x_2} &amp; \cdots &amp; \frac{\partial f_1}{\partial x_n} \\ \frac{\partial f_2}{\partial x_1} &amp; \frac{\partial f_2}{\partial x_2} &amp; \cdots &amp; \frac{\partial f_2}{\partial x_n} \\ \vdots &amp; \vdots &amp; \ddots &amp; \vdots \\ \frac{\partial f_m}{\partial x_1} &amp; \frac{\partial f_m}{\partial x_2} &amp; \cdots &amp; \frac{\partial f_m}{\partial x_n} \end{bmatrix}$</span></p><div dir = "rtl">
+<h4>
+تعریف هندسی و فیزیکی ژاکوبین
+</h4>
+<p>
+ماتریس ژاکوبین بهترین تقریب خطی یک تابع غیر خطی در همسایگی یک نقطه‌ی مشخص مانند ایکس صفر را فراهم می‌کند.
+</p>
+<h4>
+مثال
+</h4>
+</div><p><span>$f(x) = f(x_0) + J(x_0)(x - x_0)$</span></p><div dir = "rtl">
+<p>
+یا بر حسب دیفرانسیل این رابطه نشان می‌دهد که چگونه یک تغییر کوچک در فضای ورودی dx به تغییر در فضای خروجی df نگاشت می‌شود.
+</p>
+</div><p><span>$df = J \cdot dx$</span></p><div dir = "rtl">
+<h4>
+مثال
+</h4>
+<p>
+فرض کنید تبدیل مختصات قطبی به دکارتی را داریم.
+</p>
+</div><p><span>$\left\{ \begin{array}{l} x(r, \theta) = r \ cos(\theta) \\ y(r, \theta) = r \ sin(\theta) \end{array} \right.$</span></p><p><span>$q = \begin{bmatrix} r &amp; \theta \end{bmatrix}^T$</span></p><p><span>$f = \begin{bmatrix} x &amp; y \end{bmatrix}^T$</span></p><p><span>$m = n = 2$</span></p><div dir = "rtl">
+<p>
+در اینجا ورودی‌ها q و خروجی‌ها f هستند. پس ماتریس ژاکوبین برابر است با:
+</p>
+</div><p><span>$J = \begin{bmatrix} cos(\theta) &amp; -r \ sin(\theta) \\ sin(\theta) &amp; r \ cos(\theta) \end{bmatrix} = \begin{bmatrix} \frac{\partial x}{\partial r} &amp; \frac{\partial x}{\partial \theta} \\ \frac{\partial y}{\partial r} &amp; \frac{\partial y}{\partial \theta} \end{bmatrix}$</span></p><div dir = "rtl">
+<h4>
+سه کاربرد کلیدی ژاکوبین
+</h4>
+<ul>
+<li>
+خطی‌سازی سیستم‌های غیر خطی
+</li>
+<li>
+سینماتیک دیفرانسیلی در رباتیک
+</li>
+<li>
+الگوریتم‌های بهینه‌سازی عددی
+</li>
+</ul>
+<h3>
+تعیین سرعت‌ها
+</h3>
+</div><p><span>$\left\{ \begin{array}{l} A_x = L_1 cos(\theta_1) + L_2 cos(\theta_1 + \theta_2) \\ A_y = L_1 sin(\theta_1) + L_2 sin(\theta_1 + \theta_2) \end{array} \right.$</span></p><p><span>$\left\{ \begin{array}{l} \dot{A}_x = -L_1 \dot{\theta}_1 sin(\theta_1) - L_2 (\dot{\theta}_1 + \dot{\theta}_2) sin(\theta_1 + \theta_2) \\ \dot{A}_y = L_1 \dot{\theta}_1 cos(\theta_1) + L_2 (\dot{\theta}_1 + \dot{\theta}_2) cos(\theta_1 + \theta_2) \end{array} \right.$</span></p><p><span>$\left\{ \begin{array}{l} \dot{A}_x = (-L_1 sin(\theta_1) - L_2 sin(\theta_1 + \theta_2)) \dot{\theta}_1 + (-L_2 sin(\theta_1 + \theta_2)) \dot{\theta}_2 \\ \dot{A}_y = (L_1 cos(\theta_1) + L_2 cos(\theta_1 + \theta_2)) \dot{\theta}_1 + (L_2 cos(\theta_1 + \theta_2)) \dot{\theta}_2 \end{array} \right.$</span></p><p><span>$\dot{A} = J \dot{\theta} = \begin{bmatrix} \dot{A}_x \\ \dot{A}_y \end{bmatrix} = \begin{bmatrix} -L_1 sin(\theta_1) - L_2 sin(\theta_1 + \theta_2) &amp; -L_2 sin(\theta_1 + \theta_2) \\ L_1 cos(\theta_1) + L_2 cos(\theta_1 + \theta_2) &amp; L_2 cos(\theta_1 + \theta_2) \end{bmatrix} \begin{bmatrix} \dot{\theta}_1 \\ \dot{\theta}_2 \end{bmatrix}$</span></p><p><span>$\dot{\theta} = J^{-1} \dot{A}$</span></p><div dir = "rtl">
+<h4>
+وارون ماتریس ۲ در ۲
+</h4>
+</div><p><span>$R = \begin{bmatrix} a &amp; b \\ c &amp; d \end{bmatrix}$</span></p><p><span>$R^{-1} = \frac{1}{det(R)} \begin{bmatrix} -a &amp; c \\ b &amp; -d \end{bmatrix}$</span></p><p><span>$det(R) = a \ d - b \ c$</span></p><div dir = "rtl">
+<p>
+ماتریس ژاکوبین تابعی از زاویه‌های تتا یک و تتا دو است. رابطه‌ی بین نیروی وارد بر مفاصل و موقعیت، سرعت و شتاب، توسط دینامیک تعریف می‌شود.
+</p>
+</div><div dir = "rtl">
+<h2>
+تبدیل‌های همگن
+</h2>
+<p>
+بیان بردار موقعیت نقطه A بر حسب زاویه‌های تتا ۱ و تتا ۲ را سینماتیک گوییم که ریاضیات برداری برای به دست آوردن معادلات سینماتیک کمک می‌کند. تبدیل‌های همگن نقش موثری در محاسبات سینماتیک دارد.
+</p>
+</div><div dir = "rtl">
+<h2>
+دوران
+</h2>
+<p>
+دستگاه مختصات ایکس صفر ایگرگ صفر و زد صفر یا 0 را در نظر بگیرید. نقطه‌ی p در این دستگاه به صورت زیر تعریف می‌شود:
+</p>
+</div><p><span>$p = p_{x_0} \cdot i_0 + p_{y_0} \cdot j_0 + p_{z_0} \cdot k_0$</span></p><div dir = "rtl">
+<p>
+نقطه‌ی p در دستگاه ۱ به صورت زیر تعریف می‌شود:
+</p>
+</div><p><span>$p = p_{x_1} \cdot i_1 + p_{y_1} \cdot j_1 + p_{z_1} \cdot k_1$</span></p><p><span>$\left\{ \begin{array}{l} p_{x_0} = i_0 (p_{x_1} \cdot i_1 + p_{y_1} \cdot j_1 + p_{z_1} \cdot k_1) \\ p_{y_0} = j_0 (p_{x_1} \cdot i_1 + p_{y_1} \cdot j_1 + p_{z_1} \cdot k_1) \\ p_{z_0} = k_0 (p_{x_1} \cdot i_1 + p_{y_1} \cdot j_1 + p_{z_1} \cdot k_1) \end{array} \right.$</span></p><p><span>$\begin{bmatrix} p_{x_0} \\ p_{y_0} \\ p_{z_0} \end{bmatrix} = \begin{bmatrix} i_0 \cdot i_1 &amp; i_0 \cdot j_1 &amp; \cdot i_0 \cdot k_1 \\ j_0 \cdot i_1 &amp; j_0 \cdot j_1 &amp; j_0 \cdot k_1 \\ k_0 \cdot i_1 &amp; k_0 \cdot j_1 &amp; k_0 \cdot k_1 \end{bmatrix} \begin{bmatrix} p_{x_1} \\ p_{y_1} \\ p_{z_1} \end{bmatrix}$</span></p><div dir = "rtl">
+<p>
+ماتریس دوران:
+</p>
+</div><p><span>$R_0^1$</span></p><div dir = "rtl">
+<p>
+تبدیل دستگاه یک به دستگاه صفر، یعنی ماتریس R (پایین صفر بالا یک) بردار p یک را به بردار p صفر تبدیل می‌کند و این یک تبدیل همگن است.
+</p>
+</div><p><span>$p_0 = R_0^1 p_1$</span></p><div dir = "rtl">
+<p>
+ماتریس R (پایین یک بالا صفر) بردار p صفر را به بردار p یک تبدیل می‌کند.
+</p>
+</div><p><span>$p_1 = (R_0^1)^{-1} p_0 = R_1^0 p_0$</span></p><p><span>$R_1^0 = \begin{bmatrix} i_0 \cdot i_1 &amp; j_0 \cdot i_1 &amp; k_0 \cdot i_1 \\ i_0 \cdot j_1 &amp; j_0 \cdot j_1 &amp; k_0 \cdot j_1 \\ i_0 \cdot k_1 &amp; j_0 \cdot k_1 &amp; k_0 \cdot k_1 \end{bmatrix} = (R_0^1)^T$</span></p><div dir = "rtl">
+<p>
+در رابطه‌ی زیر حرف I بیانگر ماتریس همانی یا ماتریس یکه است:
+</p>
+</div><p><span>$p_0 = R_0^1 \cdot R_1^0 \cdot p_0 \longrightarrow R_0^1 \cdot R_1^0 = I$</span></p><p><span>$\frac{p_0}{p_0} = I$</span></p><p><span>$p_0 = {R_1^0}^T \cdot p_1 = R_0^1 \cdot p_1$</span></p><div dir = "rtl">
+<p>
+ماتریس دوران در صفحه‌ی ایکس-ایگرگ حول مبدا مختصات در جهت خلاف عقریه‌های ساعت به اندازه‌ی زاویه‌ی تتا به صورت زیر تعریف می‌شود.
+</p>
+</div><p><span>$\begin{bmatrix} x_1 \\ y_1 \end{bmatrix} = \begin{bmatrix} cos(\theta) &amp; -sin(\theta) \\ sin(\theta) &amp; cos(\theta) \end{bmatrix} \begin{bmatrix} x_0 \\ y_0 \end{bmatrix}$</span></p><div dir = "rtl">
+<p>
+ماتریس دوران در صفحه‌ی ایکس-ایگرگ-زد حول محور x در جهت قانون دست راست (ضرب از سمت چپ Rx) به اندازه‌ی زاویه‌ی تتا به صورت زیر تعریف می‌شود.
+</p>
+</div><p><span>$R_x(\theta) = \begin{bmatrix} 1 &amp; 0 &amp; 0 \\ 0 &amp; cos(\theta) &amp; -sin(\theta) \\ 0 &amp; sin(\theta) &amp; cos(\theta) \end{bmatrix}$</span></p><div dir = "rtl">
+<p>
+ماتریس دوران در صفحه‌ی ایکس-ایگرگ-زد حول محور y در جهت قانون دست راست به اندازه‌ی زاویه‌ی تتا به صورت زیر تعریف می‌شود.
+</p>
+</div><p><span>$R_y(\theta) = \begin{bmatrix} cos(\theta) &amp; 0 &amp; sin(\theta) \\ 0 &amp; 1 &amp; 0 \\ -sin(\theta) &amp; 0 &amp; cos(\theta) \end{bmatrix}$</span></p><div dir = "rtl">
+<p>
+ماتریس دوران در صفحه‌ی ایکس-ایگرگ-زد حول محور z (به وسیله‌ی قانون دست راست) به اندازه‌ی زاویه‌ی تتا به صورت زیر تعریف می‌شود.
+</p>
+</div><p><span>$R_z(\theta) = \begin{bmatrix} cos(\theta) &amp; -sin(\theta) &amp; 0 \\ sin(\theta) &amp; cos(\theta) &amp; 0 \\ 0 &amp; 0 &amp; 1 \end{bmatrix}$</span></p><div dir = "rtl">
+<h4>
+دوران پی در پی
+</h4>
+</div><p><span>$R_x(\theta) R_x(-\theta) = I$</span></p><p><span>$R_x(\theta_1) R_x(\theta_2) = R_x(\theta_1 + \theta_2)$</span></p><p><span>$R_x(\theta) R_y(\beta) = \begin{bmatrix} 1 &amp; 0 &amp; 0 \\ 0 &amp; cos(\theta) &amp; -sin(\theta) \\ 0 &amp; sin(\theta) &amp; cos(\theta) \end{bmatrix} \begin{bmatrix} cos(\beta) &amp; 0 &amp; sin(\beta) \\ 0 &amp; 1 &amp; 0 \\ -sin(\beta) &amp; 0 &amp; cos(\beta) \end{bmatrix} = \begin{bmatrix} &amp; &amp; \\ &amp; &amp; \\ &amp; &amp; \end{bmatrix}$</span></p><p><span>$R_y(\beta) R_x(\theta) = \begin{bmatrix} cos(\beta) &amp; 0 &amp; sin(\beta) \\ 0 &amp; 1 &amp; 0 \\ -sin(\beta) &amp; 0 &amp; cos(\beta) \end{bmatrix} \begin{bmatrix} 1 &amp; 0 &amp; 0 \\ 0 &amp; cos(\theta) &amp; -sin(\theta) \\ 0 &amp; sin(\theta) &amp; cos(\theta) \end{bmatrix} = \begin{bmatrix} &amp; &amp; \\ &amp; &amp; \\ &amp; &amp; \end{bmatrix}$</span></p><p><span>$R_x(\theta) R_y(\beta) R_z(\alpha) = \begin{bmatrix} 1 &amp; 0 &amp; 0 \\ 0 &amp; cos(\theta) &amp; -sin(\theta) \\ 0 &amp; sin(\theta) &amp; cos(\theta) \end{bmatrix} \begin{bmatrix} cos(\theta) &amp; 0 &amp; sin(\theta) \\ 0 &amp; 1 &amp; 0 \\ -sin(\theta) &amp; 0 &amp; cos(\theta) \end{bmatrix} \begin{bmatrix} cos(\theta) &amp; -sin(\theta) &amp; 0 \\ sin(\theta) &amp; cos(\theta) &amp; 0 \\ 0 &amp; 0 &amp; 1 \end{bmatrix} = \begin{bmatrix} &amp; &amp; \\ &amp; &amp; \\ &amp; &amp; \end{bmatrix}$</span></p><div dir = "rtl">
+<p>
+وقتی که نقطه‌ی p دو را با یک دوران به نقطه p یک تبدیل می‌کنیم، و سپس با دوران دیگری به نقطه‌ی p صفر تبدیل می‌کنیم، دوران پی در پی به شکل زیر زیر حاصل می‌شود:
+</p>
+<p>
+دوران اول: ماتریس R (یک پایین دو بالا)، دستگاه دو نسبت به دستگاه یک دوران یافت.
+</p>
+</div><p><span>$p_1 = R_1^2 p_2$</span></p><div dir = "rtl">
+<p>
+دوران دوم: ماتریس R (صفر پایین یک بالا)، دستگاه یک نسبت به دستگاه صفر دوران یافت.
+</p>
+</div><p><span>$p_0 = R_0^1 p_1$</span></p><div dir = "rtl">
+<p>
+در نتیجه دستگاه دو نسبت به دستگاه صفر دوران یافت.
+</p>
+</div><p><span>$\left\{ \begin{array}{l} p_0 = R_0^1 R_1^2 p_2 \\ p_0 = R_0^2 p_2 \end{array} \right. \longrightarrow R_0^2 = R_0^1 R_1^2$</span></p><p><span>$R_x(\theta) R_x(-\theta) R_y(\beta) R_x(\theta) = R_y(\beta) R_x(\theta)$</span></p><div dir = "rtl">
+<h4>
+دوران حول بردار a با زاویه تتا
+</h4>
+</div><p><span>$R_{a, \theta} = R_{z,\alpha} R_{y, \theta} R_{z, \theta} R_{y, -\beta} R_{y, -\theta}$</span></p><div dir = "rtl">
+<p>
+زاویه‌های آلفا و بتا را بر حسب بردار a مشخص کنید. اگر بزرگی بردار a برابر با یک باشد:
+</p>
+</div><p><span>$|a| = 1 \longrightarrow a_z = cos(\beta), \ a_y = sin(\beta) sin(\alpha), \ a_x = sin(\beta) cos(\alpha)$</span></p><p><span>$tan(\alpha) = \frac{a_y}{a_x} \longrightarrow \alpha = tan^{-1} (\frac{a_y}{a_x})$</span></p><p><span>$\beta = cos^{-1}(a_z)$</span></p><div dir = "rtl">
+<p>
+ماتریس دوران معادل به صورت زیر به دست می‌آید:
+</p>
+</div><p><span>$R_{a, \theta} = R_{z, \alpha} R_{y, \beta} R_{z, \theta} R_{y, -\beta} R_{z, -\alpha}$</span></p><p><span>$R = \begin{bmatrix} k_x^2 (1 - cos(\theta)) + cos(\theta) &amp; k_x k_y (1 - cos(\theta)) - k_z sin(\theta) &amp; k_x k_z (1 - cos(\theta)) + k_y sin(\theta) \\ k_x k_y (1 - cos(\theta)) + k_z sin(\theta) &amp; k_y^2 (1 - cos(\theta)) + cos(\theta) &amp; k_y k_z (1 - cos(\theta)) - k_x sin(\theta) \\ k_x k_z (1 - cos(\theta)) - k_y sin(\theta) &amp; k_y k_z (1 - cos(\theta)) + k_x sin(\theta) &amp; k_z^2 (1 - cos(\theta)) + cos(\theta) \end{bmatrix}$</span></p><p><span>$a = \begin{bmatrix} k_x \\ k_y \\ k_z \end{bmatrix}$</span></p><div dir = "rtl">
+<h4>
+محور دوران و زاویه دوران چگونه به دست می‌آید؟
+</h4>
+</div></article><nav class="docs-footer"><a class="docs-footer-prevpage" href="infraredcommunication.html">« Infrared Communication</a><div class="flexbox-break"></div><p class="footer-message">Powered by <a href="https://github.com/JuliaDocs/Documenter.jl">Documenter.jl</a> and the <a href="https://julialang.org/">Julia Programming Language</a>.</p></nav></div><div class="modal" id="documenter-settings"><div class="modal-background"></div><div class="modal-card"><header class="modal-card-head"><p class="modal-card-title">Settings</p><button class="delete"></button></header><section class="modal-card-body"><p><label class="label">Theme</label><div class="select"><select id="documenter-themepicker"><option value="auto">Automatic (OS)</option><option value="documenter-light">documenter-light</option><option value="documenter-dark">documenter-dark</option><option value="catppuccin-latte">catppuccin-latte</option><option value="catppuccin-frappe">catppuccin-frappe</option><option value="catppuccin-macchiato">catppuccin-macchiato</option><option value="catppuccin-mocha">catppuccin-mocha</option></select></div></p><hr/><p>This document was generated with <a href="https://github.com/JuliaDocs/Documenter.jl">Documenter.jl</a> version 1.20.0 on <span class="colophon-date" title="Friday 27 November 2026 13:30">Friday 27 November 2026</span>. Using Julia version 1.10.14.</p></section><footer class="modal-card-foot"></footer></div></div></div></body></html>
