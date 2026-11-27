@@ -14,7 +14,8 @@ makedocs(
         "The Maxwell Field (Persian)" => "maxwellfield_persian.md",
         "The Shape Operator" => "shapeoperator.md",
         "The Unicycle (Persian)" => "reactionwheelunicycle_persian.md",
-        "Infrared Communication" => "infraredcommunication.md"
+        "Infrared Communication" => "infraredcommunication.md",
+        "Applied Robotics" => "robotics.md"
     ],
 )
 
