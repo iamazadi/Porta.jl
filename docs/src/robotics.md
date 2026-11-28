@@ -24,6 +24,8 @@ Description = "Applied Robotics"
 
 ``A = \begin{bmatrix} A_x \\ A_y \end{bmatrix}‍‍‍‍``
 
+![inverse kinematics](./assets/applied_robotics/inverse_kinematics.png)
+
 ```@raw html
 <div dir = "rtl">
 <ul>
@@ -39,6 +41,8 @@ Description = "Applied Robotics"
 </ul>
 </div>
 ```
+
+![robot arm](./assets/applied_robotics/robot_arm.png)
 
 ``L^2 = L_1^2 + L_2^2 + 2 L_1 L_2 cos(\theta_2)``
 
@@ -88,6 +92,8 @@ Description = "Applied Robotics"
 ``\dot{A} = \begin{bmatrix} \dot{A_x} \\ \dot{A_y} \end{bmatrix}``
 
 ``\dot{\theta} = \begin{bmatrix} \dot{\theta_1} \\ \dot{\theta_2} \end{bmatrix}``
+
+![Jacobian](./assets/applied_robotics/jacobian.png)
 
 ```@raw html
 <div dir = "rtl">
@@ -154,6 +160,8 @@ Description = "Applied Robotics"
 
 ``J = \begin{bmatrix} cos(\theta) & -r \ sin(\theta) \\ sin(\theta) & r \ cos(\theta) \end{bmatrix} = \begin{bmatrix} \frac{\partial x}{\partial r} & \frac{\partial x}{\partial \theta} \\ \frac{\partial y}{\partial r} & \frac{\partial y}{\partial \theta} \end{bmatrix}``
 
+![transfer function](./assets/applied_robotics/transfer_function.png)
+
 ```@raw html
 <div dir = "rtl">
 <h4>
@@ -186,6 +194,8 @@ Description = "Applied Robotics"
 
 ``\dot{\theta} = J^{-1} \dot{A}``
 
+![inverse jacobian](./assets/applied_robotics/inverse_jacobian.png)
+
 ```@raw html
 <div dir = "rtl">
 <h4>
@@ -208,6 +218,10 @@ Description = "Applied Robotics"
 </div>
 ```
 
+![dynamics](./assets/applied_robotics/dynamics.png)
+
+![inverse dynamics](./assets/applied_robotics/inverse_dynamics.png)
+
 ```@raw html
 <div dir = "rtl">
 <h2>
@@ -218,6 +232,8 @@ Description = "Applied Robotics"
 </p>
 </div>
 ```
+
+![coordinate system](./assets/applied_robotics/coordinate_system.png)
 
 ```@raw html
 <div dir = "rtl">
@@ -241,6 +257,8 @@ Description = "Applied Robotics"
 ```
 
 ``p = p_{x_1} \cdot i_1 + p_{y_1} \cdot j_1 + p_{z_1} \cdot k_1``
+
+![rotation](./assets/applied_robotics/rotation.png)
 
 ``\left\{ \begin{array}{l} p_{x_0} = i_0 (p_{x_1} \cdot i_1 + p_{y_1} \cdot j_1 + p_{z_1} \cdot k_1) \\ p_{y_0} = j_0 (p_{x_1} \cdot i_1 + p_{y_1} \cdot j_1 + p_{z_1} \cdot k_1) \\ p_{z_0} = k_0 (p_{x_1} \cdot i_1 + p_{y_1} \cdot j_1 + p_{z_1} \cdot k_1) \end{array} \right.``
 
@@ -293,6 +311,8 @@ Description = "Applied Robotics"
 
 ``p_0 = {R_1^0}^T \cdot p_1 = R_0^1 \cdot p_1``
 
+![2D rotation](./assets/applied_robotics/2d_rotation.png)
+
 ```@raw html
 <div dir = "rtl">
 <p>
@@ -302,6 +322,8 @@ Description = "Applied Robotics"
 ```
 
 ``\begin{bmatrix} x_1 \\ y_1 \end{bmatrix} = \begin{bmatrix} cos(\theta) & -sin(\theta) \\ sin(\theta) & cos(\theta) \end{bmatrix} \begin{bmatrix} x_0 \\ y_0 \end{bmatrix}``
+
+![rotation about axes](./assets/applied_robotics/rotation_about_axes.png)
 
 ```@raw html
 <div dir = "rtl">
@@ -316,22 +338,22 @@ Description = "Applied Robotics"
 ```@raw html
 <div dir = "rtl">
 <p>
-ماتریس دوران در صفحه‌ی ایکس-ایگرگ-زد حول محور y در جهت قانون دست راست به اندازه‌ی زاویه‌ی تتا به صورت زیر تعریف می‌شود.
+ماتریس دوران در صفحه‌ی ایکس-ایگرگ-زد حول محور y در جهت قانون دست راست به اندازه‌ی زاویه‌ی بتا به صورت زیر تعریف می‌شود.
 </p>
 </div>
 ```
 
-``R_y(\theta) = \begin{bmatrix} cos(\theta) & 0 & sin(\theta) \\ 0 & 1 & 0 \\ -sin(\theta) & 0 & cos(\theta) \end{bmatrix}``
+``R_y(\beta) = \begin{bmatrix} cos(\beta) & 0 & sin(\beta) \\ 0 & 1 & 0 \\ -sin(\beta) & 0 & cos(\beta) \end{bmatrix}``
 
 ```@raw html
 <div dir = "rtl">
 <p>
-ماتریس دوران در صفحه‌ی ایکس-ایگرگ-زد حول محور z (به وسیله‌ی قانون دست راست) به اندازه‌ی زاویه‌ی تتا به صورت زیر تعریف می‌شود.
+ماتریس دوران در صفحه‌ی ایکس-ایگرگ-زد حول محور z (به وسیله‌ی قانون دست راست) به اندازه‌ی زاویه‌ی آلفا به صورت زیر تعریف می‌شود.
 </p>
 </div>
 ```
 
-``R_z(\theta) = \begin{bmatrix} cos(\theta) & -sin(\theta) & 0 \\ sin(\theta) & cos(\theta) & 0 \\ 0 & 0 & 1 \end{bmatrix}``
+``R_z(\alpha) = \begin{bmatrix} cos(\alpha) & -sin(\alpha) & 0 \\ sin(\alpha) & cos(\alpha) & 0 \\ 0 & 0 & 1 \end{bmatrix}``
 
 ```@raw html
 <div dir = "rtl">
@@ -345,11 +367,11 @@ Description = "Applied Robotics"
 
 ``R_x(\theta_1) R_x(\theta_2) = R_x(\theta_1 + \theta_2)``
 
-``R_x(\theta) R_y(\beta) = \begin{bmatrix} 1 & 0 & 0 \\ 0 & cos(\theta) & -sin(\theta) \\ 0 & sin(\theta) & cos(\theta) \end{bmatrix} \begin{bmatrix} cos(\beta) & 0 & sin(\beta) \\ 0 & 1 & 0 \\ -sin(\beta) & 0 & cos(\beta) \end{bmatrix} = \begin{bmatrix} & & \\ & & \\ & & \end{bmatrix}``
+``R_x(\theta) R_y(\beta) = \begin{bmatrix} 1 & 0 & 0 \\ 0 & cos(\theta) & -sin(\theta) \\ 0 & sin(\theta) & cos(\theta) \end{bmatrix} \begin{bmatrix} cos(\beta) & 0 & sin(\beta) \\ 0 & 1 & 0 \\ -sin(\beta) & 0 & cos(\beta) \end{bmatrix} = \begin{bmatrix} cos(\beta) & 0 & sin(\beta) \\ sin(\beta) sin(\theta) & cos(\theta) & -cos(\beta) sin(\theta) \\ -sin(\beta) cos(\theta) & sin(\theta) & cos(\beta) cos(\theta) \end{bmatrix}``
 
-``R_y(\beta) R_x(\theta) = \begin{bmatrix} cos(\beta) & 0 & sin(\beta) \\ 0 & 1 & 0 \\ -sin(\beta) & 0 & cos(\beta) \end{bmatrix} \begin{bmatrix} 1 & 0 & 0 \\ 0 & cos(\theta) & -sin(\theta) \\ 0 & sin(\theta) & cos(\theta) \end{bmatrix} = \begin{bmatrix} & & \\ & & \\ & & \end{bmatrix}``
+``R_y(\beta) R_x(\theta) = \begin{bmatrix} cos(\beta) & 0 & sin(\beta) \\ 0 & 1 & 0 \\ -sin(\beta) & 0 & cos(\beta) \end{bmatrix} \begin{bmatrix} 1 & 0 & 0 \\ 0 & cos(\theta) & -sin(\theta) \\ 0 & sin(\theta) & cos(\theta) \end{bmatrix} = \begin{bmatrix} cos(\beta) & sin(\beta) sin(\theta) & sin(\beta) cos(\theta) \\ 0 & cos(\theta) & -sin(\theta) \\ -sin(\beta) & cos(\beta) sin(\theta) & cos(\beta) cos(\theta) \end{bmatrix}``
 
-``R_x(\theta) R_y(\beta) R_z(\alpha) = \begin{bmatrix} 1 & 0 & 0 \\ 0 & cos(\theta) & -sin(\theta) \\ 0 & sin(\theta) & cos(\theta) \end{bmatrix} \begin{bmatrix} cos(\theta) & 0 & sin(\theta) \\ 0 & 1 & 0 \\ -sin(\theta) & 0 & cos(\theta) \end{bmatrix} \begin{bmatrix} cos(\theta) & -sin(\theta) & 0 \\ sin(\theta) & cos(\theta) & 0 \\ 0 & 0 & 1 \end{bmatrix} = \begin{bmatrix} & & \\ & & \\ & & \end{bmatrix}``
+``R_x(\theta) R_y(\beta) R_z(\alpha) = \begin{bmatrix} 1 & 0 & 0 \\ 0 & cos(\theta) & -sin(\theta) \\ 0 & sin(\theta) & cos(\theta) \end{bmatrix} \begin{bmatrix} cos(\beta) & 0 & sin(\beta) \\ 0 & 1 & 0 \\ -sin(\beta) & 0 & cos(\beta) \end{bmatrix} \begin{bmatrix} cos(\alpha) & -sin(\alpha) & 0 \\ sin(\alpha) & cos(\alpha) & 0 \\ 0 & 0 & 1 \end{bmatrix} = \begin{bmatrix} cos(\beta) & 0 & sin(\beta) \\ sin(\beta) sin(\theta) & cos(\theta) & -cos(\beta) sin(\theta) \\ -sin(\beta) cos(\theta) & sin(\theta) & cos(\beta) cos(\theta) \end{bmatrix} \begin{bmatrix} cos(\alpha) & -sin(\alpha) & 0 \\ sin(\alpha) & cos(\alpha) & 0 \\ 0 & 0 & 1 \end{bmatrix} = \begin{bmatrix} cos(\beta) cos(\alpha) & -cos(\beta) sin(\alpha) & sin(\beta) \\ sin(\beta) sin(\theta) cos(\alpha) + cos(\theta) sin(\alpha) & -sin(\beta) sin(\theta) sin(\alpha) + cos(\theta) cos(\alpha) & -cos(\beta) sin(\theta) \\ -sin(\beta) cos(\theta) cos(\alpha) + sin(\theta) sin(\alpha) & sin(\beta) cos(\theta) sin(\alpha) + sin(\theta) cos(\alpha) & cos(\beta) cos(\theta) \end{bmatrix}``
 
 ```@raw html
 <div dir = "rtl">
@@ -385,6 +407,8 @@ Description = "Applied Robotics"
 ``\left\{ \begin{array}{l} p_0 = R_0^1 R_1^2 p_2 \\ p_0 = R_0^2 p_2 \end{array} \right. \longrightarrow R_0^2 = R_0^1 R_1^2``
 
 ``R_x(\theta) R_x(-\theta) R_y(\beta) R_x(\theta) = R_y(\beta) R_x(\theta)``
+
+![rotation about an axis](./assets/applied_robotics/rotation_about_axis.png)
 
 ```@raw html
 <div dir = "rtl">
