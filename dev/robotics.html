@@ -12,7 +12,7 @@
 <p>
 معادله مستقیم سینماتیک ربات:
 </p>
-</div><p><span>$A = \begin{bmatrix} A_x \\ A_y \end{bmatrix}‍‍‍‍$</span></p><div dir = "rtl">
+</div><p><span>$A = \begin{bmatrix} A_x \\ A_y \end{bmatrix}‍‍‍‍$</span></p><p><img src="assets/applied_robotics/inverse_kinematics.png" alt="inverse kinematics"/></p><div dir = "rtl">
 <ul>
 <li>
 موتور ۱: M یک
@@ -24,7 +24,7 @@
 رابط L
 </li>
 </ul>
-</div><p><span>$L^2 = L_1^2 + L_2^2 + 2 L_1 L_2 cos(\theta_2)$</span></p><p><span>$L^2 - L_1^2 - L_2^2 = 2 L_1 L_2 cos(\theta_2)$</span></p><p><span>$cos(\theta_2) = \frac{L^2 - L_1^2 - L_2^2}{2 L_1 L_2}$</span></p><p><span>$A_x = L_1 cos(\theta_1) + L_2 cos(\theta_1 + \theta_2)$</span></p><p><span>$A_y = L_1 sin(\theta_1) + L_2 sin(\theta_1 + \theta_2)$</span></p><p><span>$L^2 = A_x^2 + A_y^2$</span></p><p><span>$cos(\theta_2) = \frac{A_x^2 + A_y^2 - L_1^2 - L_2^2}{2 L_1 L_2} \ \longrightarrow \theta_2$</span></p><p><span>$cos(\alpha) = \frac{L_1 + L_2 cos(\theta_2)}{L} \ \longrightarrow \alpha$</span></p><p><span>$\frac{A_y}{A_x} = tan(\theta_1 + \alpha) \longrightarrow \theta_1 + \alpha \longrightarrow \ \theta_1$</span></p><div dir = "rtl">
+</div><p><img src="assets/applied_robotics/robot_arm.png" alt="robot arm"/></p><p><span>$L^2 = L_1^2 + L_2^2 + 2 L_1 L_2 cos(\theta_2)$</span></p><p><span>$L^2 - L_1^2 - L_2^2 = 2 L_1 L_2 cos(\theta_2)$</span></p><p><span>$cos(\theta_2) = \frac{L^2 - L_1^2 - L_2^2}{2 L_1 L_2}$</span></p><p><span>$A_x = L_1 cos(\theta_1) + L_2 cos(\theta_1 + \theta_2)$</span></p><p><span>$A_y = L_1 sin(\theta_1) + L_2 sin(\theta_1 + \theta_2)$</span></p><p><span>$L^2 = A_x^2 + A_y^2$</span></p><p><span>$cos(\theta_2) = \frac{A_x^2 + A_y^2 - L_1^2 - L_2^2}{2 L_1 L_2} \ \longrightarrow \theta_2$</span></p><p><span>$cos(\alpha) = \frac{L_1 + L_2 cos(\theta_2)}{L} \ \longrightarrow \alpha$</span></p><p><span>$\frac{A_y}{A_x} = tan(\theta_1 + \alpha) \longrightarrow \theta_1 + \alpha \longrightarrow \ \theta_1$</span></p><div dir = "rtl">
 <h2>
 ژاکوبین
 </h2>
@@ -41,7 +41,7 @@
 <p>
 فرض کنید یک نگاشت یا تابع برداری داشته باشیم که n متغیر ورودی را به m متغیر خروجی تبدیل می‌کند.
 </p>
-</div><p><span>$f: \mathbb{R}^n \longrightarrow \mathbb{R}^m$</span></p><p><span>$X = \begin{bmatrix} x_1 \\ x_2 \\ x_3 \\ \vdots \\ x_n \end{bmatrix}‍‍‍‍$</span></p><p><span>$f(X) = \begin{bmatrix} f_1(x_1, x_2, \cdots, x_n) \\ f_2(x_1, x_2, \cdots, x_n) \\ \vdots \\ f_m(x_1, x_2, \cdots, x_n) \end{bmatrix}‍‍‍‍$</span></p><p><span>$\dot{A} = \begin{bmatrix} \dot{A_x} \\ \dot{A_y} \end{bmatrix}$</span></p><p><span>$\dot{\theta} = \begin{bmatrix} \dot{\theta_1} \\ \dot{\theta_2} \end{bmatrix}$</span></p><div dir = "rtl">
+</div><p><span>$f: \mathbb{R}^n \longrightarrow \mathbb{R}^m$</span></p><p><span>$X = \begin{bmatrix} x_1 \\ x_2 \\ x_3 \\ \vdots \\ x_n \end{bmatrix}‍‍‍‍$</span></p><p><span>$f(X) = \begin{bmatrix} f_1(x_1, x_2, \cdots, x_n) \\ f_2(x_1, x_2, \cdots, x_n) \\ \vdots \\ f_m(x_1, x_2, \cdots, x_n) \end{bmatrix}‍‍‍‍$</span></p><p><span>$\dot{A} = \begin{bmatrix} \dot{A_x} \\ \dot{A_y} \end{bmatrix}$</span></p><p><span>$\dot{\theta} = \begin{bmatrix} \dot{\theta_1} \\ \dot{\theta_2} \end{bmatrix}$</span></p><p><img src="assets/applied_robotics/jacobian.png" alt="Jacobian"/></p><div dir = "rtl">
 <p>
 ماتریس ژاکوبین را که با حرف J نمایش می‌دهند و یک ماتریس با ابعاد m در n می‌باشد، از تمام مشتقات جزيی مرتبه اول است.
 </p>
@@ -70,7 +70,7 @@
 <p>
 در اینجا ورودی‌ها q و خروجی‌ها f هستند. پس ماتریس ژاکوبین برابر است با:
 </p>
-</div><p><span>$J = \begin{bmatrix} cos(\theta) &amp; -r \ sin(\theta) \\ sin(\theta) &amp; r \ cos(\theta) \end{bmatrix} = \begin{bmatrix} \frac{\partial x}{\partial r} &amp; \frac{\partial x}{\partial \theta} \\ \frac{\partial y}{\partial r} &amp; \frac{\partial y}{\partial \theta} \end{bmatrix}$</span></p><div dir = "rtl">
+</div><p><span>$J = \begin{bmatrix} cos(\theta) &amp; -r \ sin(\theta) \\ sin(\theta) &amp; r \ cos(\theta) \end{bmatrix} = \begin{bmatrix} \frac{\partial x}{\partial r} &amp; \frac{\partial x}{\partial \theta} \\ \frac{\partial y}{\partial r} &amp; \frac{\partial y}{\partial \theta} \end{bmatrix}$</span></p><p><img src="assets/applied_robotics/transfer_function.png" alt="transfer function"/></p><div dir = "rtl">
 <h4>
 سه کاربرد کلیدی ژاکوبین
 </h4>
@@ -88,7 +88,7 @@
 <h3>
 تعیین سرعت‌ها
 </h3>
-</div><p><span>$\left\{ \begin{array}{l} A_x = L_1 cos(\theta_1) + L_2 cos(\theta_1 + \theta_2) \\ A_y = L_1 sin(\theta_1) + L_2 sin(\theta_1 + \theta_2) \end{array} \right.$</span></p><p><span>$\left\{ \begin{array}{l} \dot{A}_x = -L_1 \dot{\theta}_1 sin(\theta_1) - L_2 (\dot{\theta}_1 + \dot{\theta}_2) sin(\theta_1 + \theta_2) \\ \dot{A}_y = L_1 \dot{\theta}_1 cos(\theta_1) + L_2 (\dot{\theta}_1 + \dot{\theta}_2) cos(\theta_1 + \theta_2) \end{array} \right.$</span></p><p><span>$\left\{ \begin{array}{l} \dot{A}_x = (-L_1 sin(\theta_1) - L_2 sin(\theta_1 + \theta_2)) \dot{\theta}_1 + (-L_2 sin(\theta_1 + \theta_2)) \dot{\theta}_2 \\ \dot{A}_y = (L_1 cos(\theta_1) + L_2 cos(\theta_1 + \theta_2)) \dot{\theta}_1 + (L_2 cos(\theta_1 + \theta_2)) \dot{\theta}_2 \end{array} \right.$</span></p><p><span>$\dot{A} = J \dot{\theta} = \begin{bmatrix} \dot{A}_x \\ \dot{A}_y \end{bmatrix} = \begin{bmatrix} -L_1 sin(\theta_1) - L_2 sin(\theta_1 + \theta_2) &amp; -L_2 sin(\theta_1 + \theta_2) \\ L_1 cos(\theta_1) + L_2 cos(\theta_1 + \theta_2) &amp; L_2 cos(\theta_1 + \theta_2) \end{bmatrix} \begin{bmatrix} \dot{\theta}_1 \\ \dot{\theta}_2 \end{bmatrix}$</span></p><p><span>$\dot{\theta} = J^{-1} \dot{A}$</span></p><div dir = "rtl">
+</div><p><span>$\left\{ \begin{array}{l} A_x = L_1 cos(\theta_1) + L_2 cos(\theta_1 + \theta_2) \\ A_y = L_1 sin(\theta_1) + L_2 sin(\theta_1 + \theta_2) \end{array} \right.$</span></p><p><span>$\left\{ \begin{array}{l} \dot{A}_x = -L_1 \dot{\theta}_1 sin(\theta_1) - L_2 (\dot{\theta}_1 + \dot{\theta}_2) sin(\theta_1 + \theta_2) \\ \dot{A}_y = L_1 \dot{\theta}_1 cos(\theta_1) + L_2 (\dot{\theta}_1 + \dot{\theta}_2) cos(\theta_1 + \theta_2) \end{array} \right.$</span></p><p><span>$\left\{ \begin{array}{l} \dot{A}_x = (-L_1 sin(\theta_1) - L_2 sin(\theta_1 + \theta_2)) \dot{\theta}_1 + (-L_2 sin(\theta_1 + \theta_2)) \dot{\theta}_2 \\ \dot{A}_y = (L_1 cos(\theta_1) + L_2 cos(\theta_1 + \theta_2)) \dot{\theta}_1 + (L_2 cos(\theta_1 + \theta_2)) \dot{\theta}_2 \end{array} \right.$</span></p><p><span>$\dot{A} = J \dot{\theta} = \begin{bmatrix} \dot{A}_x \\ \dot{A}_y \end{bmatrix} = \begin{bmatrix} -L_1 sin(\theta_1) - L_2 sin(\theta_1 + \theta_2) &amp; -L_2 sin(\theta_1 + \theta_2) \\ L_1 cos(\theta_1) + L_2 cos(\theta_1 + \theta_2) &amp; L_2 cos(\theta_1 + \theta_2) \end{bmatrix} \begin{bmatrix} \dot{\theta}_1 \\ \dot{\theta}_2 \end{bmatrix}$</span></p><p><span>$\dot{\theta} = J^{-1} \dot{A}$</span></p><p><img src="assets/applied_robotics/inverse_jacobian.png" alt="inverse jacobian"/></p><div dir = "rtl">
 <h4>
 وارون ماتریس ۲ در ۲
 </h4>
@@ -96,14 +96,14 @@
 <p>
 ماتریس ژاکوبین تابعی از زاویه‌های تتا یک و تتا دو است. رابطه‌ی بین نیروی وارد بر مفاصل و موقعیت، سرعت و شتاب، توسط دینامیک تعریف می‌شود.
 </p>
-</div><div dir = "rtl">
+</div><p><img src="assets/applied_robotics/dynamics.png" alt="dynamics"/></p><p><img src="assets/applied_robotics/inverse_dynamics.png" alt="inverse dynamics"/></p><div dir = "rtl">
 <h2>
 تبدیل‌های همگن
 </h2>
 <p>
 بیان بردار موقعیت نقطه A بر حسب زاویه‌های تتا ۱ و تتا ۲ را سینماتیک گوییم که ریاضیات برداری برای به دست آوردن معادلات سینماتیک کمک می‌کند. تبدیل‌های همگن نقش موثری در محاسبات سینماتیک دارد.
 </p>
-</div><div dir = "rtl">
+</div><p><img src="assets/applied_robotics/coordinate_system.png" alt="coordinate system"/></p><div dir = "rtl">
 <h2>
 دوران
 </h2>
@@ -114,7 +114,7 @@
 <p>
 نقطه‌ی p در دستگاه ۱ به صورت زیر تعریف می‌شود:
 </p>
-</div><p><span>$p = p_{x_1} \cdot i_1 + p_{y_1} \cdot j_1 + p_{z_1} \cdot k_1$</span></p><p><span>$\left\{ \begin{array}{l} p_{x_0} = i_0 (p_{x_1} \cdot i_1 + p_{y_1} \cdot j_1 + p_{z_1} \cdot k_1) \\ p_{y_0} = j_0 (p_{x_1} \cdot i_1 + p_{y_1} \cdot j_1 + p_{z_1} \cdot k_1) \\ p_{z_0} = k_0 (p_{x_1} \cdot i_1 + p_{y_1} \cdot j_1 + p_{z_1} \cdot k_1) \end{array} \right.$</span></p><p><span>$\begin{bmatrix} p_{x_0} \\ p_{y_0} \\ p_{z_0} \end{bmatrix} = \begin{bmatrix} i_0 \cdot i_1 &amp; i_0 \cdot j_1 &amp; \cdot i_0 \cdot k_1 \\ j_0 \cdot i_1 &amp; j_0 \cdot j_1 &amp; j_0 \cdot k_1 \\ k_0 \cdot i_1 &amp; k_0 \cdot j_1 &amp; k_0 \cdot k_1 \end{bmatrix} \begin{bmatrix} p_{x_1} \\ p_{y_1} \\ p_{z_1} \end{bmatrix}$</span></p><div dir = "rtl">
+</div><p><span>$p = p_{x_1} \cdot i_1 + p_{y_1} \cdot j_1 + p_{z_1} \cdot k_1$</span></p><p><img src="assets/applied_robotics/rotation.png" alt="rotation"/></p><p><span>$\left\{ \begin{array}{l} p_{x_0} = i_0 (p_{x_1} \cdot i_1 + p_{y_1} \cdot j_1 + p_{z_1} \cdot k_1) \\ p_{y_0} = j_0 (p_{x_1} \cdot i_1 + p_{y_1} \cdot j_1 + p_{z_1} \cdot k_1) \\ p_{z_0} = k_0 (p_{x_1} \cdot i_1 + p_{y_1} \cdot j_1 + p_{z_1} \cdot k_1) \end{array} \right.$</span></p><p><span>$\begin{bmatrix} p_{x_0} \\ p_{y_0} \\ p_{z_0} \end{bmatrix} = \begin{bmatrix} i_0 \cdot i_1 &amp; i_0 \cdot j_1 &amp; \cdot i_0 \cdot k_1 \\ j_0 \cdot i_1 &amp; j_0 \cdot j_1 &amp; j_0 \cdot k_1 \\ k_0 \cdot i_1 &amp; k_0 \cdot j_1 &amp; k_0 \cdot k_1 \end{bmatrix} \begin{bmatrix} p_{x_1} \\ p_{y_1} \\ p_{z_1} \end{bmatrix}$</span></p><div dir = "rtl">
 <p>
 ماتریس دوران:
 </p>
@@ -130,27 +130,27 @@
 <p>
 در رابطه‌ی زیر حرف I بیانگر ماتریس همانی یا ماتریس یکه است:
 </p>
-</div><p><span>$p_0 = R_0^1 \cdot R_1^0 \cdot p_0 \longrightarrow R_0^1 \cdot R_1^0 = I$</span></p><p><span>$\frac{p_0}{p_0} = I$</span></p><p><span>$p_0 = {R_1^0}^T \cdot p_1 = R_0^1 \cdot p_1$</span></p><div dir = "rtl">
+</div><p><span>$p_0 = R_0^1 \cdot R_1^0 \cdot p_0 \longrightarrow R_0^1 \cdot R_1^0 = I$</span></p><p><span>$\frac{p_0}{p_0} = I$</span></p><p><span>$p_0 = {R_1^0}^T \cdot p_1 = R_0^1 \cdot p_1$</span></p><p><img src="assets/applied_robotics/2d_rotation.png" alt="2D rotation"/></p><div dir = "rtl">
 <p>
 ماتریس دوران در صفحه‌ی ایکس-ایگرگ حول مبدا مختصات در جهت خلاف عقریه‌های ساعت به اندازه‌ی زاویه‌ی تتا به صورت زیر تعریف می‌شود.
 </p>
-</div><p><span>$\begin{bmatrix} x_1 \\ y_1 \end{bmatrix} = \begin{bmatrix} cos(\theta) &amp; -sin(\theta) \\ sin(\theta) &amp; cos(\theta) \end{bmatrix} \begin{bmatrix} x_0 \\ y_0 \end{bmatrix}$</span></p><div dir = "rtl">
+</div><p><span>$\begin{bmatrix} x_1 \\ y_1 \end{bmatrix} = \begin{bmatrix} cos(\theta) &amp; -sin(\theta) \\ sin(\theta) &amp; cos(\theta) \end{bmatrix} \begin{bmatrix} x_0 \\ y_0 \end{bmatrix}$</span></p><p><img src="assets/applied_robotics/rotation_about_axes.png" alt="rotation about axes"/></p><div dir = "rtl">
 <p>
 ماتریس دوران در صفحه‌ی ایکس-ایگرگ-زد حول محور x در جهت قانون دست راست (ضرب از سمت چپ Rx) به اندازه‌ی زاویه‌ی تتا به صورت زیر تعریف می‌شود.
 </p>
 </div><p><span>$R_x(\theta) = \begin{bmatrix} 1 &amp; 0 &amp; 0 \\ 0 &amp; cos(\theta) &amp; -sin(\theta) \\ 0 &amp; sin(\theta) &amp; cos(\theta) \end{bmatrix}$</span></p><div dir = "rtl">
 <p>
-ماتریس دوران در صفحه‌ی ایکس-ایگرگ-زد حول محور y در جهت قانون دست راست به اندازه‌ی زاویه‌ی تتا به صورت زیر تعریف می‌شود.
+ماتریس دوران در صفحه‌ی ایکس-ایگرگ-زد حول محور y در جهت قانون دست راست به اندازه‌ی زاویه‌ی بتا به صورت زیر تعریف می‌شود.
 </p>
-</div><p><span>$R_y(\theta) = \begin{bmatrix} cos(\theta) &amp; 0 &amp; sin(\theta) \\ 0 &amp; 1 &amp; 0 \\ -sin(\theta) &amp; 0 &amp; cos(\theta) \end{bmatrix}$</span></p><div dir = "rtl">
+</div><p><span>$R_y(\beta) = \begin{bmatrix} cos(\beta) &amp; 0 &amp; sin(\beta) \\ 0 &amp; 1 &amp; 0 \\ -sin(\beta) &amp; 0 &amp; cos(\beta) \end{bmatrix}$</span></p><div dir = "rtl">
 <p>
-ماتریس دوران در صفحه‌ی ایکس-ایگرگ-زد حول محور z (به وسیله‌ی قانون دست راست) به اندازه‌ی زاویه‌ی تتا به صورت زیر تعریف می‌شود.
+ماتریس دوران در صفحه‌ی ایکس-ایگرگ-زد حول محور z (به وسیله‌ی قانون دست راست) به اندازه‌ی زاویه‌ی آلفا به صورت زیر تعریف می‌شود.
 </p>
-</div><p><span>$R_z(\theta) = \begin{bmatrix} cos(\theta) &amp; -sin(\theta) &amp; 0 \\ sin(\theta) &amp; cos(\theta) &amp; 0 \\ 0 &amp; 0 &amp; 1 \end{bmatrix}$</span></p><div dir = "rtl">
+</div><p><span>$R_z(\alpha) = \begin{bmatrix} cos(\alpha) &amp; -sin(\alpha) &amp; 0 \\ sin(\alpha) &amp; cos(\alpha) &amp; 0 \\ 0 &amp; 0 &amp; 1 \end{bmatrix}$</span></p><div dir = "rtl">
 <h4>
 دوران پی در پی
 </h4>
-</div><p><span>$R_x(\theta) R_x(-\theta) = I$</span></p><p><span>$R_x(\theta_1) R_x(\theta_2) = R_x(\theta_1 + \theta_2)$</span></p><p><span>$R_x(\theta) R_y(\beta) = \begin{bmatrix} 1 &amp; 0 &amp; 0 \\ 0 &amp; cos(\theta) &amp; -sin(\theta) \\ 0 &amp; sin(\theta) &amp; cos(\theta) \end{bmatrix} \begin{bmatrix} cos(\beta) &amp; 0 &amp; sin(\beta) \\ 0 &amp; 1 &amp; 0 \\ -sin(\beta) &amp; 0 &amp; cos(\beta) \end{bmatrix} = \begin{bmatrix} &amp; &amp; \\ &amp; &amp; \\ &amp; &amp; \end{bmatrix}$</span></p><p><span>$R_y(\beta) R_x(\theta) = \begin{bmatrix} cos(\beta) &amp; 0 &amp; sin(\beta) \\ 0 &amp; 1 &amp; 0 \\ -sin(\beta) &amp; 0 &amp; cos(\beta) \end{bmatrix} \begin{bmatrix} 1 &amp; 0 &amp; 0 \\ 0 &amp; cos(\theta) &amp; -sin(\theta) \\ 0 &amp; sin(\theta) &amp; cos(\theta) \end{bmatrix} = \begin{bmatrix} &amp; &amp; \\ &amp; &amp; \\ &amp; &amp; \end{bmatrix}$</span></p><p><span>$R_x(\theta) R_y(\beta) R_z(\alpha) = \begin{bmatrix} 1 &amp; 0 &amp; 0 \\ 0 &amp; cos(\theta) &amp; -sin(\theta) \\ 0 &amp; sin(\theta) &amp; cos(\theta) \end{bmatrix} \begin{bmatrix} cos(\theta) &amp; 0 &amp; sin(\theta) \\ 0 &amp; 1 &amp; 0 \\ -sin(\theta) &amp; 0 &amp; cos(\theta) \end{bmatrix} \begin{bmatrix} cos(\theta) &amp; -sin(\theta) &amp; 0 \\ sin(\theta) &amp; cos(\theta) &amp; 0 \\ 0 &amp; 0 &amp; 1 \end{bmatrix} = \begin{bmatrix} &amp; &amp; \\ &amp; &amp; \\ &amp; &amp; \end{bmatrix}$</span></p><div dir = "rtl">
+</div><p><span>$R_x(\theta) R_x(-\theta) = I$</span></p><p><span>$R_x(\theta_1) R_x(\theta_2) = R_x(\theta_1 + \theta_2)$</span></p><p><span>$R_x(\theta) R_y(\beta) = \begin{bmatrix} 1 &amp; 0 &amp; 0 \\ 0 &amp; cos(\theta) &amp; -sin(\theta) \\ 0 &amp; sin(\theta) &amp; cos(\theta) \end{bmatrix} \begin{bmatrix} cos(\beta) &amp; 0 &amp; sin(\beta) \\ 0 &amp; 1 &amp; 0 \\ -sin(\beta) &amp; 0 &amp; cos(\beta) \end{bmatrix} = \begin{bmatrix} cos(\beta) &amp; 0 &amp; sin(\beta) \\ sin(\beta) sin(\theta) &amp; cos(\theta) &amp; -cos(\beta) sin(\theta) \\ -sin(\beta) cos(\theta) &amp; sin(\theta) &amp; cos(\beta) cos(\theta) \end{bmatrix}$</span></p><p><span>$R_y(\beta) R_x(\theta) = \begin{bmatrix} cos(\beta) &amp; 0 &amp; sin(\beta) \\ 0 &amp; 1 &amp; 0 \\ -sin(\beta) &amp; 0 &amp; cos(\beta) \end{bmatrix} \begin{bmatrix} 1 &amp; 0 &amp; 0 \\ 0 &amp; cos(\theta) &amp; -sin(\theta) \\ 0 &amp; sin(\theta) &amp; cos(\theta) \end{bmatrix} = \begin{bmatrix} cos(\beta) &amp; sin(\beta) sin(\theta) &amp; sin(\beta) cos(\theta) \\ 0 &amp; cos(\theta) &amp; -sin(\theta) \\ -sin(\beta) &amp; cos(\beta) sin(\theta) &amp; cos(\beta) cos(\theta) \end{bmatrix}$</span></p><p><span>$R_x(\theta) R_y(\beta) R_z(\alpha) = \begin{bmatrix} 1 &amp; 0 &amp; 0 \\ 0 &amp; cos(\theta) &amp; -sin(\theta) \\ 0 &amp; sin(\theta) &amp; cos(\theta) \end{bmatrix} \begin{bmatrix} cos(\beta) &amp; 0 &amp; sin(\beta) \\ 0 &amp; 1 &amp; 0 \\ -sin(\beta) &amp; 0 &amp; cos(\beta) \end{bmatrix} \begin{bmatrix} cos(\alpha) &amp; -sin(\alpha) &amp; 0 \\ sin(\alpha) &amp; cos(\alpha) &amp; 0 \\ 0 &amp; 0 &amp; 1 \end{bmatrix} = \begin{bmatrix} cos(\beta) &amp; 0 &amp; sin(\beta) \\ sin(\beta) sin(\theta) &amp; cos(\theta) &amp; -cos(\beta) sin(\theta) \\ -sin(\beta) cos(\theta) &amp; sin(\theta) &amp; cos(\beta) cos(\theta) \end{bmatrix} \begin{bmatrix} cos(\alpha) &amp; -sin(\alpha) &amp; 0 \\ sin(\alpha) &amp; cos(\alpha) &amp; 0 \\ 0 &amp; 0 &amp; 1 \end{bmatrix} = \begin{bmatrix} cos(\beta) cos(\alpha) &amp; -cos(\beta) sin(\alpha) &amp; sin(\beta) \\ sin(\beta) sin(\theta) cos(\alpha) + cos(\theta) sin(\alpha) &amp; -sin(\beta) sin(\theta) sin(\alpha) + cos(\theta) cos(\alpha) &amp; -cos(\beta) sin(\theta) \\ -sin(\beta) cos(\theta) cos(\alpha) + sin(\theta) sin(\alpha) &amp; sin(\beta) cos(\theta) sin(\alpha) + sin(\theta) cos(\alpha) &amp; cos(\beta) cos(\theta) \end{bmatrix}$</span></p><div dir = "rtl">
 <p>
 وقتی که نقطه‌ی p دو را با یک دوران به نقطه p یک تبدیل می‌کنیم، و سپس با دوران دیگری به نقطه‌ی p صفر تبدیل می‌کنیم، دوران پی در پی به شکل زیر زیر حاصل می‌شود:
 </p>
@@ -165,7 +165,7 @@
 <p>
 در نتیجه دستگاه دو نسبت به دستگاه صفر دوران یافت.
 </p>
-</div><p><span>$\left\{ \begin{array}{l} p_0 = R_0^1 R_1^2 p_2 \\ p_0 = R_0^2 p_2 \end{array} \right. \longrightarrow R_0^2 = R_0^1 R_1^2$</span></p><p><span>$R_x(\theta) R_x(-\theta) R_y(\beta) R_x(\theta) = R_y(\beta) R_x(\theta)$</span></p><div dir = "rtl">
+</div><p><span>$\left\{ \begin{array}{l} p_0 = R_0^1 R_1^2 p_2 \\ p_0 = R_0^2 p_2 \end{array} \right. \longrightarrow R_0^2 = R_0^1 R_1^2$</span></p><p><span>$R_x(\theta) R_x(-\theta) R_y(\beta) R_x(\theta) = R_y(\beta) R_x(\theta)$</span></p><p><img src="assets/applied_robotics/rotation_about_axis.png" alt="rotation about an axis"/></p><div dir = "rtl">
 <h4>
 دوران حول بردار a با زاویه تتا
 </h4>
@@ -181,4 +181,4 @@
 <h4>
 محور دوران و زاویه دوران چگونه به دست می‌آید؟
 </h4>
-</div></article><nav class="docs-footer"><a class="docs-footer-prevpage" href="infraredcommunication.html">« Infrared Communication</a><div class="flexbox-break"></div><p class="footer-message">Powered by <a href="https://github.com/JuliaDocs/Documenter.jl">Documenter.jl</a> and the <a href="https://julialang.org/">Julia Programming Language</a>.</p></nav></div><div class="modal" id="documenter-settings"><div class="modal-background"></div><div class="modal-card"><header class="modal-card-head"><p class="modal-card-title">Settings</p><button class="delete"></button></header><section class="modal-card-body"><p><label class="label">Theme</label><div class="select"><select id="documenter-themepicker"><option value="auto">Automatic (OS)</option><option value="documenter-light">documenter-light</option><option value="documenter-dark">documenter-dark</option><option value="catppuccin-latte">catppuccin-latte</option><option value="catppuccin-frappe">catppuccin-frappe</option><option value="catppuccin-macchiato">catppuccin-macchiato</option><option value="catppuccin-mocha">catppuccin-mocha</option></select></div></p><hr/><p>This document was generated with <a href="https://github.com/JuliaDocs/Documenter.jl">Documenter.jl</a> version 1.20.0 on <span class="colophon-date" title="Friday 27 November 2026 13:30">Friday 27 November 2026</span>. Using Julia version 1.10.14.</p></section><footer class="modal-card-foot"></footer></div></div></div></body></html>
+</div></article><nav class="docs-footer"><a class="docs-footer-prevpage" href="infraredcommunication.html">« Infrared Communication</a><div class="flexbox-break"></div><p class="footer-message">Powered by <a href="https://github.com/JuliaDocs/Documenter.jl">Documenter.jl</a> and the <a href="https://julialang.org/">Julia Programming Language</a>.</p></nav></div><div class="modal" id="documenter-settings"><div class="modal-background"></div><div class="modal-card"><header class="modal-card-head"><p class="modal-card-title">Settings</p><button class="delete"></button></header><section class="modal-card-body"><p><label class="label">Theme</label><div class="select"><select id="documenter-themepicker"><option value="auto">Automatic (OS)</option><option value="documenter-light">documenter-light</option><option value="documenter-dark">documenter-dark</option><option value="catppuccin-latte">catppuccin-latte</option><option value="catppuccin-frappe">catppuccin-frappe</option><option value="catppuccin-macchiato">catppuccin-macchiato</option><option value="catppuccin-mocha">catppuccin-mocha</option></select></div></p><hr/><p>This document was generated with <a href="https://github.com/JuliaDocs/Documenter.jl">Documenter.jl</a> version 1.20.0 on <span class="colophon-date" title="Saturday 28 November 2026 11:39">Saturday 28 November 2026</span>. Using Julia version 1.10.14.</p></section><footer class="modal-card-foot"></footer></div></div></div></body></html>
