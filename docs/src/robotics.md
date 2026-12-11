@@ -453,5 +453,135 @@ Description = "Applied Robotics"
 <h4>
 محور دوران و زاویه دوران چگونه به دست می‌آید؟
 </h4>
+<p>
+چنانچه ماتریس دوران به صورت عددی داده شود:
+</p>
+</div>
+```
+
+``R = \begin{bmatrix} R_{11} & R_{12} & R_{13} \\ R_{21} & R_{22} & R_{23} \\ R_{31} & R_{32} & R_{33} \end{bmatrix}``
+
+``\left\{ \begin{array}{l} R_{11} + R_{22} + R_{33} = (1 - cos(\theta)) (k_x^2 + k_y^2 + k_z^2) + 3 cos(\theta) = 1 + 2 cos(\theta) \\ k_x^2 + k_y^2 + k_z^2 = 1  \end{array} \right.``
+
+``R_{11} + R_{22} + R_{33} = 1 + 2 cos(\theta)``
+
+``cos(\theta) = \frac{R_{11} + R_{22} + R_{33} - 1}{2} \longrightarrow \theta``
+
+``\left\{ \begin{array}{l} R_{32} - R_{23} = 2 k_x sin(\theta) \longrightarrow k_x = \frac{R_{32} - R_{23}}{2 sin(\theta)} \\ R_{13} - R_{31} = 2 k_y sin(\theta) \longrightarrow k_y = \frac{R_{13} - R_{31}}{2 sin(\theta)} \\ R_{21} - R_{12} = 2 k_z sin(\theta) \longrightarrow k_z = \frac{R_{21} - R_{12}}{2 sin(\theta)} \end{array} \right.``
+
+``sin(\theta) = \sqrt{1 - cos^2(\theta)}``
+
+``a = \begin{bmatrix} k_x \\ k_y \\ k_z \end{bmatrix} = \begin{bmatrix} \frac{R_{32} - R_{23}}{2 sin(\theta)} \\ \frac{R_{13} - R_{31}}{2 sin(\theta)} \\ \frac{R_{21} - R_{12}}{2 sin(\theta)} \end{bmatrix} = \frac{1}{2 sin(\theta)} \begin{bmatrix} R_{32} - R_{23} \\ R_{13} - R_{31} \\ R_{21} - R_{12} \end{bmatrix}``
+
+```@raw html
+<div dir = "rtl">
+<h4>
+تمرین
+</h4>
+<p>
+دوران در ماتریس زیر را به دست آورید.
+</p>
+</div>
+```
+
+``R = \begin{bmatrix} 1 & 0 & 0 \\ 0 & \frac{\sqrt{3}}{2} & -\frac{1}{2} \\ 0 & \frac{1}{2} & \frac{\sqrt3}{2} \end{bmatrix}``
+
+```@raw html
+<div dir = "rtl">
+<p>
+حل:
+</p>
+</div>
+```
+
+``cos(\theta) = \frac{1 + \frac{\sqrt{3}}{2} + \frac{\sqrt{3}}{2} - 1}{2} = \frac{\sqrt{3}}{2}``
+
+``\theta = acos(\frac{\sqrt{3}}{2}) = \frac{\pi}{6}``
+
+``sin(\theta) = sin(\frac{\pi}{6}) = \frac{1}{2}``
+
+``a = \begin{bmatrix} \frac{\frac{1}{2} - (-\frac{1}{2})}{2 sin(\frac{\pi}{6})} \\ \frac{0 - 0}{\frac{1}{2}} \\ \frac{0 - 0}{\frac{1}{2}} \end{bmatrix} = \begin{bmatrix} 1 \\ 0 \\ 0 \end{bmatrix}``
+
+![translation](./assets/applied_robotics/translation.jpeg)
+
+```@raw html
+<div dir = "rtl">
+<h3>
+انتقال
+</h3>
+<p>
+در انتقال مبدا دستگاه مختصات جا‌به‌جا می‌شود، و محورها بدون تغییر خواهند بود.
+</p>
+<p>
+انتقال اول:
+</p>
+</div>
+```
+
+``(1) \ \ p_0 = d_0^1 + p_1``
+
+```@raw html
+<div dir = "rtl">
+<p>
+انتقال اول:
+</p>
+</div>
+```
+
+``(2) \ \ p_1 = d_1^2 + p_2``
+
+```@raw html
+<div dir = "rtl">
+<p>
+انتقال اول و دوم:
+</p>
+</div>
+```
+
+``(1)(2) \longrightarrow p_0 = d_1^2 + p_2 = d_0^1 + d_1^2 + p_2``
+
+![translation and rotation](./assets/applied_robotics/translation_and_rotation.jpeg)
+
+```@raw html
+<div dir = "rtl">
+<p>
+تبدیل شامل انتقال و دوران:
+</p>
+</div>
+```
+
+``d_0^2 = d_0^1 + R_0^1 p``
+
+```@raw html
+<div dir = "rtl">
+<p>
+فقط دوران:
+</p>
+</div>
+```
+
+``p_0 = d_0^1 + R_0^1 p_1``
+
+```@raw html
+<div dir = "rtl">
+<p>
+فقط انتقال:
+</p>
+</div>
+```
+
+``R_0^1 = I``
+
+``p_0 = d_0^1 + p_1``
+
+``\begin{bmatrix} p_0 \\ 1 \end{bmatrix} = \begin{bmatrix} R_0^1 & d_0^1 \\ \cdots & 1 \end{bmatrix} \begin{bmatrix} p_1 \\ 1 \end{bmatrix}``
+
+``p_0^1 = \begin{bmatrix} R_0^1 & d_0^1 \\ \cdots & 1 \end{bmatrix}``
+
+```@raw html
+<div dir = "rtl">
+<p>
+دو انتقال پی‌در‌پی:
+</p>
 </div>
 ```
