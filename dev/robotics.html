@@ -181,4 +181,52 @@
 <h4>
 محور دوران و زاویه دوران چگونه به دست می‌آید؟
 </h4>
-</div></article><nav class="docs-footer"><a class="docs-footer-prevpage" href="infraredcommunication.html">« Infrared Communication</a><div class="flexbox-break"></div><p class="footer-message">Powered by <a href="https://github.com/JuliaDocs/Documenter.jl">Documenter.jl</a> and the <a href="https://julialang.org/">Julia Programming Language</a>.</p></nav></div><div class="modal" id="documenter-settings"><div class="modal-background"></div><div class="modal-card"><header class="modal-card-head"><p class="modal-card-title">Settings</p><button class="delete"></button></header><section class="modal-card-body"><p><label class="label">Theme</label><div class="select"><select id="documenter-themepicker"><option value="auto">Automatic (OS)</option><option value="documenter-light">documenter-light</option><option value="documenter-dark">documenter-dark</option><option value="catppuccin-latte">catppuccin-latte</option><option value="catppuccin-frappe">catppuccin-frappe</option><option value="catppuccin-macchiato">catppuccin-macchiato</option><option value="catppuccin-mocha">catppuccin-mocha</option></select></div></p><hr/><p>This document was generated with <a href="https://github.com/JuliaDocs/Documenter.jl">Documenter.jl</a> version 1.20.0 on <span class="colophon-date" title="Saturday 28 November 2026 11:39">Saturday 28 November 2026</span>. Using Julia version 1.10.14.</p></section><footer class="modal-card-foot"></footer></div></div></div></body></html>
+<p>
+چنانچه ماتریس دوران به صورت عددی داده شود:
+</p>
+</div><p><span>$R = \begin{bmatrix} R_{11} &amp; R_{12} &amp; R_{13} \\ R_{21} &amp; R_{22} &amp; R_{23} \\ R_{31} &amp; R_{32} &amp; R_{33} \end{bmatrix}$</span></p><p><span>$\left\{ \begin{array}{l} R_{11} + R_{22} + R_{33} = (1 - cos(\theta)) (k_x^2 + k_y^2 + k_z^2) + 3 cos(\theta) = 1 + 2 cos(\theta) \\ k_x^2 + k_y^2 + k_z^2 = 1  \end{array} \right.$</span></p><p><span>$R_{11} + R_{22} + R_{33} = 1 + 2 cos(\theta)$</span></p><p><span>$cos(\theta) = \frac{R_{11} + R_{22} + R_{33} - 1}{2} \longrightarrow \theta$</span></p><p><span>$\left\{ \begin{array}{l} R_{32} - R_{23} = 2 k_x sin(\theta) \longrightarrow k_x = \frac{R_{32} - R_{23}}{2 sin(\theta)} \\ R_{13} - R_{31} = 2 k_y sin(\theta) \longrightarrow k_y = \frac{R_{13} - R_{31}}{2 sin(\theta)} \\ R_{21} - R_{12} = 2 k_z sin(\theta) \longrightarrow k_z = \frac{R_{21} - R_{12}}{2 sin(\theta)} \end{array} \right.$</span></p><p><span>$sin(\theta) = \sqrt{1 - cos^2(\theta)}$</span></p><p><span>$a = \begin{bmatrix} k_x \\ k_y \\ k_z \end{bmatrix} = \begin{bmatrix} \frac{R_{32} - R_{23}}{2 sin(\theta)} \\ \frac{R_{13} - R_{31}}{2 sin(\theta)} \\ \frac{R_{21} - R_{12}}{2 sin(\theta)} \end{bmatrix} = \frac{1}{2 sin(\theta)} \begin{bmatrix} R_{32} - R_{23} \\ R_{13} - R_{31} \\ R_{21} - R_{12} \end{bmatrix}$</span></p><div dir = "rtl">
+<h4>
+تمرین
+</h4>
+<p>
+دوران در ماتریس زیر را به دست آورید.
+</p>
+</div><p><span>$R = \begin{bmatrix} 1 &amp; 0 &amp; 0 \\ 0 &amp; \frac{\sqrt{3}}{2} &amp; -\frac{1}{2} \\ 0 &amp; \frac{1}{2} &amp; \frac{\sqrt3}{2} \end{bmatrix}$</span></p><div dir = "rtl">
+<p>
+حل:
+</p>
+</div><p><span>$cos(\theta) = \frac{1 + \frac{\sqrt{3}}{2} + \frac{\sqrt{3}}{2} - 1}{2} = \frac{\sqrt{3}}{2}$</span></p><p><span>$\theta = acos(\frac{\sqrt{3}}{2}) = \frac{\pi}{6}$</span></p><p><span>$sin(\theta) = sin(\frac{\pi}{6}) = \frac{1}{2}$</span></p><p><span>$a = \begin{bmatrix} \frac{\frac{1}{2} - (-\frac{1}{2})}{2 sin(\frac{\pi}{6})} \\ \frac{0 - 0}{\frac{1}{2}} \\ \frac{0 - 0}{\frac{1}{2}} \end{bmatrix} = \begin{bmatrix} 1 \\ 0 \\ 0 \end{bmatrix}$</span></p><p><img src="assets/applied_robotics/translation.jpeg" alt="translation"/></p><div dir = "rtl">
+<h3>
+انتقال
+</h3>
+<p>
+در انتقال مبدا دستگاه مختصات جا‌به‌جا می‌شود، و محورها بدون تغییر خواهند بود.
+</p>
+<p>
+انتقال اول:
+</p>
+</div><p><span>$(1) \ \ p_0 = d_0^1 + p_1$</span></p><div dir = "rtl">
+<p>
+انتقال اول:
+</p>
+</div><p><span>$(2) \ \ p_1 = d_1^2 + p_2$</span></p><div dir = "rtl">
+<p>
+انتقال اول و دوم:
+</p>
+</div><p><span>$(1)(2) \longrightarrow p_0 = d_1^2 + p_2 = d_0^1 + d_1^2 + p_2$</span></p><p><img src="assets/applied_robotics/translation_and_rotation.jpeg" alt="translation and rotation"/></p><div dir = "rtl">
+<p>
+تبدیل شامل انتقال و دوران:
+</p>
+</div><p><span>$d_0^2 = d_0^1 + R_0^1 p$</span></p><div dir = "rtl">
+<p>
+فقط دوران:
+</p>
+</div><p><span>$p_0 = d_0^1 + R_0^1 p_1$</span></p><div dir = "rtl">
+<p>
+فقط انتقال:
+</p>
+</div><p><span>$R_0^1 = I$</span></p><p><span>$p_0 = d_0^1 + p_1$</span></p><p><span>$\begin{bmatrix} p_0 \\ 1 \end{bmatrix} = \begin{bmatrix} R_0^1 &amp; d_0^1 \\ \cdots &amp; 1 \end{bmatrix} \begin{bmatrix} p_1 \\ 1 \end{bmatrix}$</span></p><p><span>$p_0^1 = \begin{bmatrix} R_0^1 &amp; d_0^1 \\ \cdots &amp; 1 \end{bmatrix}$</span></p><div dir = "rtl">
+<p>
+دو انتقال پی‌در‌پی:
+</p>
+</div></article><nav class="docs-footer"><a class="docs-footer-prevpage" href="infraredcommunication.html">« Infrared Communication</a><div class="flexbox-break"></div><p class="footer-message">Powered by <a href="https://github.com/JuliaDocs/Documenter.jl">Documenter.jl</a> and the <a href="https://julialang.org/">Julia Programming Language</a>.</p></nav></div><div class="modal" id="documenter-settings"><div class="modal-background"></div><div class="modal-card"><header class="modal-card-head"><p class="modal-card-title">Settings</p><button class="delete"></button></header><section class="modal-card-body"><p><label class="label">Theme</label><div class="select"><select id="documenter-themepicker"><option value="auto">Automatic (OS)</option><option value="documenter-light">documenter-light</option><option value="documenter-dark">documenter-dark</option><option value="catppuccin-latte">catppuccin-latte</option><option value="catppuccin-frappe">catppuccin-frappe</option><option value="catppuccin-macchiato">catppuccin-macchiato</option><option value="catppuccin-mocha">catppuccin-mocha</option></select></div></p><hr/><p>This document was generated with <a href="https://github.com/JuliaDocs/Documenter.jl">Documenter.jl</a> version 1.20.0 on <span class="colophon-date" title="Friday 11 December 2026 06:32">Friday 11 December 2026</span>. Using Julia version 1.10.14.</p></section><footer class="modal-card-foot"></footer></div></div></div></body></html>
